@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms fermion_exclusion_lock_reentrancy_blocked
+#print axioms fermion_exclusion_lock_underpaid_rejected
+#print axioms fermion_exclusion_lock_zero_owner_rejected
+#print axioms fermion_exclusion_lock_mint_preserves_cap
+#print axioms fermion_exclusion_lock_mint_conserves_supply_diff
+end LeanVerify
